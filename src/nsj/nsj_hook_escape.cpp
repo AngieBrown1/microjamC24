@@ -3,6 +3,7 @@
 #include "nsj_Enemy.h"
 #include "nsj_boundingBox.h"
 #include "bn_regular_bg_items_nsj_background.h"
+#include "bn_sound_items.h"
 
 namespace
 {
@@ -23,8 +24,9 @@ namespace nsj
    nsj_hook_escape::nsj_hook_escape([[maybe_unused]] int completed_games, [[maybe_unused]] const mj::game_data &data) : mj::game("nsj"),
                                                                                                                         _player({0, 0}, 2),
                                                                                                                         _background(bn::regular_bg_items::nsj_background.create_bg(0, 0))
-
    {
+     play_sound(bn::sound_items::nsj_background_music,completed_games,data);
+
       mj::difficulty_level difficulty =
           recommended_difficulty_level(completed_games, data);
 
