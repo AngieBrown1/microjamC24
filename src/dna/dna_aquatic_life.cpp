@@ -6,17 +6,6 @@
 
 #include "bn_sprite_items_dna_shark.h"
 #include "bn_sprite_items_dna_squid.h"
-
-#include "bn_regular_bg_ptr.h"
-#include "bn_regular_bg_items_dna_background.h"
-
-namespace {
-
-
- 
- bn::regular_bg_ptr bg = bn::regular_bg_items::dna_background.create_bg(0,0);
-
-}
             
 namespace dna {
 

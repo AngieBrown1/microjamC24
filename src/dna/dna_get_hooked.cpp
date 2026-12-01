@@ -2,6 +2,7 @@
 #include "dna_player.h"
 
 #include "mj/mj_game_list.h"
+#include "bn_regular_bg_items_dna_background.h"
 
 namespace
 {
@@ -36,7 +37,8 @@ namespace dna {
     _timer(INITIAL_TIMER), 
     _hit(false), 
     _enemies(),
-    _enemy_speed(enemy_speed(recommended_difficulty_level(completed_games, data))) {}
+    _enemy_speed(enemy_speed(recommended_difficulty_level(completed_games, data))), 
+    _background(bn::regular_bg_items::dna_background.create_bg(0, 0)) {}
 
     bn::string<16> dna_get_hooked::title() const {
         return "DODGE!";
