@@ -99,6 +99,7 @@ namespace nsj
          if (_enemies[i].get_bounding_box().intersects(_player.get_bounding_box()))
          {
             _hooked = true;
+           bn::sound::items::nsj_collision_sound.play();
          }
       }
 
@@ -109,6 +110,8 @@ namespace nsj
          if (shark.get_bounding_box().intersects(_player.get_bounding_box()))
          {
             _hooked = true;
+          bn::sound::items::nsj_collision_sound.play();
+            
          }
       }
 
