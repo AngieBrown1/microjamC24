@@ -99,7 +99,6 @@ namespace nsj
          if (_enemies[i].get_bounding_box().intersects(_player.get_bounding_box()))
          {
             _hooked = true;
-           bn::sound::items::nsj_collision_sound.play();
          }
       }
 
@@ -110,10 +109,13 @@ namespace nsj
          if (shark.get_bounding_box().intersects(_player.get_bounding_box()))
          {
             _hooked = true;
-          bn::sound::items::nsj_collision_sound.play();
             
          }
       }
+      if (_hooked && !data.muted)
+{
+    bn::sound_items::nsj_game_over.play();
+}
 
       // Creates a game result indicating whether the game is finished and whether the title should be hidden early
       // For this game the game should end early if the player has won (if victory returns true)
@@ -126,6 +128,7 @@ namespace nsj
 
    {
       return !_hooked;
+     
    }
 
    void nsj_hook_escape::fade_in([[maybe_unused]] const mj::game_data &data)
