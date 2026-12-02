@@ -40,7 +40,16 @@ namespace nsj
       {
          _sharks.push_back(
              Shark(-80, -40, _recommended_shark_speed(difficulty)));
+      }  
+
+      if (difficulty == mj::difficulty_level::HARD){
+         _sharks.push_back(
+            Shark(80,40,_recommended_shark_speed(difficulty)-.25)
+         );
       }
+
+
+
    }
 
    bn::string<16> nsj_hook_escape::title() const
@@ -58,7 +67,7 @@ namespace nsj
       {
          return .75;
       }
-      return 1;
+      return .75;
    }
 
    bn::fixed nsj_hook_escape::_recommended_shark_speed(mj::difficulty_level difficulty)
@@ -71,7 +80,7 @@ namespace nsj
       {
          return .75;
       }
-      return 1;
+      return .75;
    }
 
    int nsj_hook_escape::total_frames() const
