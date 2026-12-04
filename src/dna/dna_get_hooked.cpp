@@ -4,6 +4,8 @@
 #include "mj/mj_game_list.h"
 #include "bn_regular_bg_items_dna_background.h"
 
+#include "bn_sound_items.h"
+
 namespace
 {
     constexpr bn::string_view code_credits[] = { "Kealii Ohumukini", "Angela Brown" };
@@ -38,7 +40,9 @@ namespace dna {
     _hit(false), 
     _enemies(),
     _enemy_speed(enemy_speed(recommended_difficulty_level(completed_games, data))), 
-    _background(bn::regular_bg_items::dna_background.create_bg(0, 0)) {}
+    _background(bn::regular_bg_items::dna_background.create_bg(0, 0)) {
+        play_sound(bn::sound_items::dna_background_music, completed_games, data);
+    }
 
     bn::string<16> dna_get_hooked::title() const {
         return "DODGE!";
