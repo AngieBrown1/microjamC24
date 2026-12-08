@@ -8,9 +8,9 @@
 namespace
 {
    constexpr bn::string_view code_credits[] = {"Necobi Williams", "Samantha Jimenez"};
-   constexpr bn::string_view graphics_credits[] = {""};
-   constexpr bn::string_view sfx_credits[] = {""};
-   constexpr bn::string_view music_credits[] = {""};
+   constexpr bn::string_view graphics_credits[] = {"Samantha Jimenez"};
+   constexpr bn::string_view sfx_credits[] = {"den_yes"};
+   constexpr bn::string_view music_credits[] = {"You're Perfect Studio"};
 }
 
 MJ_GAME_LIST_ADD(nsj::nsj_hook_escape)
