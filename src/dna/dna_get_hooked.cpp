@@ -9,9 +9,9 @@
 namespace
 {
     constexpr bn::string_view code_credits[] = { "Kealii Ohumukini", "Angela Brown" };
-    constexpr bn::string_view graphics_credits[] = { "" };
-    constexpr bn::string_view sfx_credits[] = {""};
-    constexpr bn::string_view music_credits[] = {""};
+    constexpr bn::string_view graphics_credits[] = { "Kealii Ohumukini", "Angela Brown" };
+    constexpr bn::string_view sfx_credits[] = {"artisticdude"};
+    constexpr bn::string_view music_credits[] = {"SpiderDave"};
 
     bn::fixed enemy_speed(mj::difficulty_level difficulty) {
         if (difficulty == mj::difficulty_level::EASY) return 2;
