@@ -45,7 +45,7 @@ namespace dna {
     }
 
     bn::string<16> dna_get_hooked::title() const {
-        return "DODGE!";
+        return "Harpoon Lagoon";
     }
 
     int dna_get_hooked::total_frames() const {
