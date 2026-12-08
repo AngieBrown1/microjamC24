@@ -27,16 +27,28 @@ namespace luv {
         //Get the player bounding box
         bn::rect get_bounding_box();
 
+        //Set the player speed
+        void set_speed(bn::fixed _player_speed);
+
         //Set the player bounding box
         void set_bounding_box(bn::sprite_ptr _player_sprite, bn::size _player_size);
 
         //Get the player
         luv_player get_player();
 
+        /**
+         * reads the player dpad movement and updates the sprite animation.
+         */
+        void _update_animation();
+
+        //Implement scroll logic by gettting player x and y.
+        bn::fixed get_player_x();
+        bn::fixed get_player_y();
+        
     private:
      //sprite to display the characters
         bn::sprite_ptr _sprite;
-        bn::sprite_animate_action<4> _sprite_action;
+        bn::sprite_animate_action<10> _sprite_action;
         //the pixels the player moves
         bn::fixed _speed;
         bn::size _size;
@@ -45,11 +57,6 @@ namespace luv {
          * Reads D-pad movement to move the player
          */
         void _update_position();
-
-        /**
-         * reads the player dpad movement and updates the sprite animation.
-         */
-        void _update_animation();
     };
      
 }
